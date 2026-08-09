@@ -19,51 +19,18 @@
   <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 </head>
 <body>
-  <nav id="main-nav">
-  <div class="logo">KS_</div>
- 
-  <ul class="nav-links" id="nav-links">
-    <li><a href="#hero"    onclick="closeNav()">home</a></li>
-    <li><a href="#about"    onclick="closeNav()">About</a></li>
-    <li><a href="#skills"   onclick="closeNav()">Skills</a></li>
-    <li><a href="#projects" onclick="closeNav()">Projects</a></li>
-    <li><a href="#achievements"    onclick="closeNav()">achievements</a></li>
-    <li><a href="#contact"  onclick="closeNav()">Contact</a></li>
-  </ul>
- 
-  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
-    <span><a href="#contact"  onclick="closeNav()">Contact</a></span>
-    <span><a href="#contact"  onclick="closeNav()">Contact</a></span>
-    <span><a href="#contact"  onclick="closeNav()">Contact</a></span>
-    <span><a href="#contact"  onclick="closeNav()">Contact</a></span>
-    <span><a href="#contact"  onclick="closeNav()">Contact</a></span>
-  </button>
-</nav>
- 
-<div class="sidebar-overlay" id="sidebar-overlay" onclick="closeNav()"></div>
- 
-<aside class="sidebar" id="sidebar" aria-hidden="true">
-  <div class="sidebar-header">
-    <div class="logo">KS_</div>
-    <button class="sidebar-close" onclick="closeNav()" aria-label="Close menu">✕</button>
-  </div>
- 
-  <ul class="sidebar-links">
-    <li><a href="#hero"    onclick="closeNav()"><span class="sidebar-num">01</span>Home</a></li>
-    <li><a href="#about"    onclick="closeNav()"><span class="sidebar-num">01</span>About</a></li>
-    <li><a href="#skills"   onclick="closeNav()"><span class="sidebar-num">02</span>Skills</a></li>
-    <li><a href="#projects" onclick="closeNav()"><span class="sidebar-num">03</span>Projects</a></li>
-    <li><a href="#achievements" onclick="closeNav()"><span class="sidebar-num">03</span>Achievements</a></li>
-    <li><a href="#contact"  onclick="closeNav()"><span class="sidebar-num">04</span>Contact</a></li>
-  </ul>
- 
-  <div class="sidebar-footer">
-    <div class="sidebar-status">
-      <div class="status-dot"></div>
-      Open to opportunities
-    </div>
-  </div>
-</aside>
+  <nav>
+    <div class="logo">Ks_</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#achievements">Achievements</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
   <div id="hero">
     <div class="hero-grid-bg"></div>
     <div class="hero-tag">Available for work</div>
@@ -442,54 +409,6 @@
       document.getElementById(id).addEventListener('input', function () {
         this.classList.remove('invalid');
       });
-    });
-  })();
-  (function () {
-    var hamburger = document.getElementById('hamburger');
-    var sidebar   = document.getElementById('sidebar');
-    var overlay   = document.getElementById('sidebar-overlay');
- 
-    function openNav() {
-      sidebar.classList.add('open');
-      overlay.classList.add('visible');
-      hamburger.classList.add('open');
-      hamburger.setAttribute('aria-expanded', 'true');
-      sidebar.setAttribute('aria-hidden', 'false');
-      document.body.classList.add('sidebar-open');
-    }
- 
-    function closeNav() {
-      sidebar.classList.remove('open');
-      overlay.classList.remove('visible');
-      hamburger.classList.remove('open');
-      hamburger.setAttribute('aria-expanded', 'false');
-      sidebar.setAttribute('aria-hidden', 'true');
-      document.body.classList.remove('sidebar-open');
-    }
- 
-    // Make closeNav globally accessible (used in onclick attributes)
-    window.closeNav = closeNav;
- 
-    hamburger.addEventListener('click', function () {
-      if (sidebar.classList.contains('open')) {
-        closeNav();
-      } else {
-        openNav();
-      }
-    });
- 
-    // Close on Escape key
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && sidebar.classList.contains('open')) {
-        closeNav();
-      }
-    });
- 
-    // Close if window resizes to desktop
-    window.addEventListener('resize', function () {
-      if (window.innerWidth > 768) {
-        closeNav();
-      }
     });
   })();
 </script>
