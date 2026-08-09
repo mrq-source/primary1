@@ -353,6 +353,12 @@
       background-position: center;
       border-color: var(--accent);
     }
+    #project3{
+      background-image: url(project3.jpeg);
+      background-size: cover;
+      background-position: center;
+      border-color: var(--accent);
+    }
     .project-body { padding: 1.25rem; }
     .project-num {
       font-size: 0.65rem;
